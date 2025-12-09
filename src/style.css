@@ -1,0 +1,85 @@
+:root {
+  --bg-color: #000;
+  --text-color: #0ff;
+  --mdr-blue: #00e0ff;
+}
+
+body {
+  margin: 0;
+  overflow: hidden;
+  background: var(--bg-color);
+  color: var(--text-color);
+  font-family: 'Courier New', Courier, monospace;
+  user-select: none;
+}
+
+#scene-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 10;
+  /* Above video */
+}
+
+#ui-layer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 20;
+  /* Above scene */
+  pointer-events: none;
+}
+
+#loading {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 24px;
+  background: rgba(0, 0, 0, 0.8);
+  padding: 20px;
+  border: 1px solid var(--mdr-blue);
+  pointer-events: auto;
+  cursor: pointer;
+}
+
+#timer-display {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  font-size: 32px;
+  color: var(--mdr-blue);
+  text-shadow: 0 0 10px var(--mdr-blue);
+  background: rgba(0, 0, 0, 0.5);
+  padding: 10px;
+  border: 1px solid var(--mdr-blue);
+}
+
+.bin-card {
+  background: rgba(0, 20, 40, 0.7);
+  color: var(--mdr-blue);
+  margin: 10px;
+  border: 1px solid var(--mdr-blue);
+  padding: 10px;
+  font-size: 14px;
+  text-align: center;
+  box-shadow: 0 0 10px rgba(0, 224, 255, 0.2);
+  min-width: 100px;
+}
+
+.giant-smiley {
+  font-size: 100px;
+  display: block;
+  margin-bottom: 20px;
+  line-height: 1;
+}
+
+.victory-text {
+  font-size: 30px;
+  color: var(--mdr-blue);
+  text-shadow: 0 0 20px var(--mdr-blue);
+}
